@@ -146,7 +146,9 @@ final class SystemCleanerViewModel {
 
     func selectAll(_ selected: Bool) {
         if selected {
-            selectedItemIDs = Set(
+            // Görünür öğeler mevcut seçime eklenir; arama veya kategori
+            // filtresi dışındaki seçimler korunur.
+            selectedItemIDs.formUnion(
                 visibleItems
                     .filter { $0.isSelectable && !$0.isSystemRelated }
                     .map(\.id)

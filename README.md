@@ -9,7 +9,7 @@ Swift 6, SwiftUI ve Swift Concurrency ile yazıldı; üçüncü taraf kütüphan
 | **Process Manager** | Kullanıcı uygulamalarını ve süreçlerini listeler, arar, sıralar, sonlandırır. |
 | **Port Manager** | Port kullanan süreçleri listeler; portu kullanan uygulamayı gösterir ve süreci sonlandırır. |
 | **App Uninstaller** | Uygulamayı ilişkili dosyalarıyla birlikte bulur, seçerek Çöp'e taşır. |
-| **System Cleaner** | Önbellek, günlük, eski geçici dosya ve uygulama kalıntılarını analiz edip temizler. |
+| **System Cleaner** | Önbellek, günlük, eski geçici dosya ve uygulama kalıntılarını analiz edip temizler; öğe adı, yol ve kategoriye göre arama yapılabilir. |
 | **Menü çubuğu paneli** | macOS menü çubuğundaki simgeye tıklanınca açılır; CPU, bellek, disk, ağ ve en çok CPU kullanan süreçleri gösterir. |
 
 ### Menü çubuğu paneli
